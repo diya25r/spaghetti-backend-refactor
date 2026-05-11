@@ -1,0 +1,1 @@
+{"id":1,"title":"My First Post","content":"Hello world!","published":true,"authorId":1,"createdAt":"2026-05-11T15:59:22.200Z","author":{"id":1,"firstName":"Alice","lastName":"Smith","email":"alice@example.com","isActive":true}}
